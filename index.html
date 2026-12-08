@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="Harold Jerson Correa Pulido | Gestión de producto, CRM, CX y proyectos. Experiencia en telecomunicaciones y logística; Product Owner certificado.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Harold Correa — Product Owner & Product Strategy">
+  <meta property="og:description" content="Gestión de producto, experiencia del cliente, CRM y ejecución de proyectos.">
+  <title>Harold Correa | Producto, Estrategia & CX</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8f6;
+      --surface: #ffffff;
+      --surface-2: #f0f2f1;
+      --ink: #172334;
+      --text: #344155;
+      --muted: #687588;
+      --line: #e0e5e6;
+      --accent: #4b59f5;
+      --accent-strong: #3546db;
+      --accent-faint: #eef0ff;
+      --deep: #101b2c;
+      --deep-text: #cbd7e8;
+      --lime: #dbff8b;
+      --nav: rgba(247,248,246,.91);
+      --shadow: 0 16px 55px rgba(18, 34, 54, .055);
+      --radius: 24px;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg:#0b121d;
+      --surface:#121c2b;
+      --surface-2:#192536;
+      --ink:#f2f6fc;
+      --text:#ccd7e7;
+      --muted:#a5b3c5;
+      --line:#29364a;
+      --accent:#9ba3ff;
+      --accent-strong:#bec4ff;
+      --accent-faint:#222b4b;
+      --nav:rgba(11,18,29,.92);
+      --shadow:0 20px 60px rgba(0,0,0,.14);
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:110px}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;cursor:pointer}
+    button, a{-webkit-tap-highlight-color:transparent}
+    button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    ::selection{background:#c0c8ff;color:#101a2a}
+    .skip{position:absolute;top:-80px;left:20px;background:var(--surface);color:var(--ink);padding:10px 18px;z-index:100}
+    .skip:focus{top:12px}
+    .progress{position:fixed;inset:0 auto auto 0;width:0;height:3px;background:var(--accent);z-index:60;transition:width .08s linear;pointer-events:none}
+    .container{width:min(1160px,calc(100% - 72px));margin-inline:auto}
+    .site-header{position:sticky;top:0;z-index:50;background:var(--nav);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .header-inner{min-height:79px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:inline-flex;align-items:center;gap:11px;min-width:210px;color:var(--ink)}
+    .brand-mark{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:850;font-size:13px;letter-spacing:-1px}
+    .brand-name{font-size:13px;line-height:1.15;font-weight:850;letter-spacing:.02em}
+    .brand-name small{display:block;margin-top:5px;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:29px}
+    .nav-links a{font-size:12px;font-weight:750;color:var(--muted);transition:color .2s}
+    .nav-links a:hover,.nav-links a[aria-current="true"]{color:var(--accent)}
+    .header-actions{display:flex;align-items:center;gap:8px}
+    .icon-btn{height:39px;min-width:39px;border:1px solid var(--line);background:var(--surface);border-radius:12px;color:var(--ink);display:grid;place-items:center;transition:background .2s,transform .2s}
+    .icon-btn:hover{background:var(--surface-2);transform:translateY(-1px)}
+    .icon-btn svg,.btn svg,.link-arrow svg,.quick-action svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+    .menu-toggle{display:none}
+    .nav-print{display:none}
+    .btn{border:1px solid transparent;border-radius:13px;padding:13px 19px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:830;letter-spacing:.015em;transition:transform .2s,background .2s,border-color .2s;min-height:47px}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-primary:hover{background:var(--accent-strong)}
+    .btn-outline{border-color:rgba(255,255,255,.28);color:#fff;background:rgba(255,255,255,.07)}
+    .btn-outline:hover{background:rgba(255,255,255,.14)}
+    .btn-light{background:var(--surface);color:var(--ink);border-color:var(--line)}
+    .header-cta{padding:10px 15px;min-height:39px}
+    .hero{padding:38px 0 0}
+    .hero-shell{background:var(--deep);color:white;border-radius:30px;overflow:hidden;position:relative;min-height:600px;isolation:isolate}
+    .hero-shell::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(231,237,255,.12) .65px,transparent .65px);background-size:18px 18px;mask-image:linear-gradient(90deg,transparent 34%,#000 100%);opacity:.5;z-index:-1}
+    .hero-shell::after{content:"";position:absolute;width:400px;height:400px;border:1px solid rgba(255,255,255,.07);border-radius:50%;top:-245px;right:-195px;box-shadow:0 0 0 58px rgba(255,255,255,.018),0 0 0 130px rgba(255,255,255,.015);z-index:-1}
+    .hero-main{display:grid;grid-template-columns:1.13fr .87fr;min-height:550px;gap:20px;align-items:center;padding:72px 65px 46px}
+    .eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 25px;font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.2em;color:#a8b9ff}
+    .eyebrow::before{content:"";width:25px;height:1px;background:currentColor}
+    .hero h1{max-width:710px;font-size:clamp(42px,5.1vw,72px);letter-spacing:-.063em;line-height:1.065;font-weight:780;margin:0}
+    .hero h1 .highlight{color:var(--lime)}
+    .hero-summary{max-width:535px;font-size:15px;line-height:1.8;color:var(--deep-text);margin:25px 0 27px}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-aside{position:relative;display:flex;align-items:center;justify-content:center;min-height:445px}
+    .portrait-wrap{width:min(350px,100%);aspect-ratio: .83;position:relative;border-radius:185px 185px 28px 28px;padding:9px;background:linear-gradient(160deg,rgba(219,255,139,.83),rgba(124,150,255,.08) 50%,rgba(255,255,255,.3));box-shadow:0 30px 60px rgba(0,0,0,.25)}
+    .portrait{width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:180px 180px 22px 22px;filter:saturate(.87) contrast(1.035);background:#dde4eb}
+    .orbit{position:absolute;width:108%;height:84%;border:1px solid rgba(210,230,255,.14);border-radius:50%;transform:rotate(-33deg);pointer-events:none;z-index:-1}
+    .floating-note{position:absolute;bottom:6px;left:-43px;background:#fff;color:#213146;padding:15px 17px;border-radius:16px;box-shadow:0 15px 30px rgba(0,0,0,.2);display:flex;align-items:center;gap:11px;max-width:190px}
+    .floating-note .dot{width:11px;height:11px;flex:0 0 11px;background:#93dd5e;border-radius:50%;box-shadow:0 0 0 4px #e4f8d9}
+    .floating-note span{font-size:11px;line-height:1.35;font-weight:750}
+    .hero-bottom{border-top:1px solid rgba(255,255,255,.12);padding:20px 65px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#c9d4e0;font-size:10px;text-transform:uppercase;letter-spacing:.16em;font-weight:790}
+    .hero-bottom .focus-list{display:flex;flex-wrap:wrap;gap:20px}
+    .hero-bottom .focus-list span+span::before{content:"•";color:var(--lime);margin-right:20px}
+    .section{padding:108px 0 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+    .section-overline{display:inline-block;font-size:10px;letter-spacing:.19em;font-weight:900;color:var(--accent);text-transform:uppercase;margin-bottom:13px}
+    h2,h3,p{overflow-wrap:break-word}
+    h2{font-size:clamp(30px,3.9vw,49px);line-height:1.13;letter-spacing:-.05em;color:var(--ink);margin:0;font-weight:800}
+    .section-description{color:var(--muted);font-size:13px;max-width:350px;margin:0 0 4px;line-height:1.75}
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .metric{padding:27px 24px 25px;border:1px solid var(--line);background:var(--surface);border-radius:20px;box-shadow:var(--shadow);min-height:184px;display:flex;flex-direction:column}
+    .metric-num{font-size:clamp(34px,3.8vw,51px);line-height:1.05;color:var(--ink);letter-spacing:-.065em;font-weight:850;margin-bottom:13px}
+    .metric-num .unit{font-size:.54em;color:var(--accent);vertical-align:12%}
+    .metric-label{font-size:13px;font-weight:780;color:var(--ink);line-height:1.4;margin-bottom:10px}
+    .metric-meta{font-size:11px;color:var(--muted);line-height:1.45;margin-top:auto}
+    .caption-line{font-size:11px;color:var(--muted);margin:17px 0 0}
+    .journey{display:grid;grid-template-columns:230px minmax(0,1fr);gap:50px}
+    .journey-aside{align-self:start;position:sticky;top:118px}
+    .journey-aside p{font-size:13px;color:var(--muted);margin:14px 0 0;line-height:1.8}
+    .timeline{border-left:1px solid var(--line);padding-left:31px;display:grid;gap:17px}
+    .job{position:relative;padding:28px 31px;background:var(--surface);border:1px solid var(--line);border-radius:21px;box-shadow:var(--shadow)}
+    .job::before{content:"";position:absolute;width:13px;height:13px;background:var(--accent);border:3px solid var(--bg);border-radius:50%;left:-39px;top:34px;box-shadow:0 0 0 1px var(--accent)}
+    .job-kicker{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px;font-weight:730;letter-spacing:.015em;margin-bottom:13px}
+    .job .company{color:var(--accent)}
+    .job h3{font-size:22px;line-height:1.2;letter-spacing:-.035em;color:var(--ink);margin:0 0 15px}
+    .job p{font-size:13px;line-height:1.8;margin:0 0 16px}
+    .job ul{padding:0;margin:0 0 10px;list-style:none;display:grid;gap:12px}
+    .job li{position:relative;padding-left:18px;color:var(--text);font-size:12.5px;line-height:1.65}
+    .job li::before{content:"";position:absolute;left:0;top:.66em;width:6px;height:6px;background:var(--accent);border-radius:2px}
+    .tags{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0 0}
+    .tag{font-size:10px;font-weight:780;letter-spacing:.015em;color:var(--text);background:var(--surface-2);border:1px solid var(--line);border-radius:99px;padding:6px 10px}
+    .job details{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+    .job summary{list-style:none;color:var(--accent);font-size:12px;font-weight:800;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+    .job summary::-webkit-details-marker{display:none}
+    .job summary::after{content:"+";font-size:17px;line-height:1;margin-left:3px}
+    .job details[open] summary::after{content:"−"}
+    .job details ul{margin:15px 0 2px}
+    .expertise-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .expertise{padding:25px 22px 24px;background:var(--surface);border:1px solid var(--line);border-radius:20px;min-height:215px;transition:transform .2s,border-color .2s}
+    .expertise:hover{transform:translateY(-4px);border-color:var(--accent)}
+    .expertise-icon{height:42px;width:42px;display:grid;place-items:center;background:var(--accent-faint);border-radius:12px;color:var(--accent);font-size:22px;font-weight:800;margin-bottom:28px}
+    .expertise h3{font-size:16px;color:var(--ink);line-height:1.35;letter-spacing:-.02em;margin:0 0 11px}
+    .expertise p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
+    .ai-capability{margin-top:16px;padding:27px 30px 23px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:18px}
+    .ai-capability-head{display:flex;gap:14px;align-items:center;margin-bottom:13px}
+    .ai-symbol{display:grid;place-items:center;flex:0 0 45px;height:45px;border-radius:13px;background:var(--accent-faint);color:var(--accent);font-size:23px}
+    .ai-kicker{display:block;color:var(--accent);font-size:10px;font-weight:850;text-transform:uppercase;letter-spacing:.11em;margin-bottom:3px}
+    .ai-capability h3{font-size:19px;line-height:1.35;color:var(--ink);letter-spacing:-.025em;margin:0}
+    .ai-capability p{color:var(--muted);font-size:12px;line-height:1.85;max-width:870px;margin:0 0 19px}
+    .ai-capability p strong{color:var(--ink)}
+    .ai-steps{display:flex;flex-wrap:wrap;gap:9px}
+    .ai-steps span{border:1px solid var(--line);border-radius:100px;background:var(--surface-2);padding:7px 13px;font-size:10px;font-weight:800;color:var(--text)}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .education-card{border-radius:20px;background:var(--surface);border:1px solid var(--line);padding:27px 28px;display:flex;flex-direction:column;min-height:182px}
+    .education-card .edu-years{font-size:11px;color:var(--accent);font-weight:850;margin-bottom:16px;letter-spacing:.04em}
+    .education-card h3{font-size:20px;line-height:1.3;color:var(--ink);letter-spacing:-.03em;margin:0 0 8px}
+    .education-card p{font-size:12px;color:var(--muted);margin:0 0 12px}
+    .education-card .edu-status{margin-top:auto;font-size:10px;font-weight:800;color:var(--ink)}
+    .cert-heading{margin-top:50px;margin-bottom:20px;display:flex;justify-content:space-between;gap:15px;align-items:center}
+    .cert-heading h3{font-size:23px;letter-spacing:-.035em;color:var(--ink);margin:0}
+    .filter-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:17px}
+    .filter-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:11px;border-radius:100px;padding:9px 15px;font-weight:760;transition:background .2s,color .2s}
+    .filter-btn:hover{color:var(--ink);border-color:var(--accent)}
+    .filter-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .cert{display:flex;align-items:start;gap:12px;min-height:85px;background:var(--surface);border:1px solid var(--line);padding:17px;border-radius:14px;transition:background .2s}
+    .cert[hidden]{display:none!important}
+    .cert-symbol{font-size:10px;color:var(--accent);border:1px solid var(--line);background:var(--accent-faint);padding:4px 7px;border-radius:6px;line-height:1.6;font-weight:850;flex-shrink:0}
+    .cert-name{font-size:11px;color:var(--ink);font-weight:800;line-height:1.55;margin:0}
+    .cert-source{font-size:10px;color:var(--muted);margin-top:5px;line-height:1.4}
+    .contact-section{padding-bottom:42px}
+    .contact-card{background:var(--deep);border-radius:28px;padding:55px 59px;display:grid;grid-template-columns:1fr .83fr;gap:50px;color:white;align-items:center;position:relative;overflow:hidden}
+    .contact-card::after{content:"";position:absolute;width:300px;height:300px;right:-110px;bottom:-220px;border:65px solid rgba(155,163,255,.07);border-radius:50%;pointer-events:none}
+    .contact-card h2{color:white;font-size:clamp(34px,4vw,48px)}
+    .contact-card p{font-size:13px;color:#c2cce0;line-height:1.8;margin:17px 0 0;max-width:440px}
+    .contact-card .section-overline{color:var(--lime)}
+    .contact-actions{position:relative;display:grid;gap:11px;z-index:1}
+    .quick-action{display:flex;justify-content:space-between;align-items:center;padding:17px 20px;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.17);color:white;border-radius:14px;min-width:0;transition:background .2s}
+    .quick-action:hover{background:rgba(255,255,255,.12)}
+    .quick-action small{display:block;color:#a7b9cf;text-transform:uppercase;letter-spacing:.14em;font-size:9px;font-weight:850;margin-bottom:5px}
+    .quick-action strong{font-size:13px;font-weight:730;overflow-wrap:anywhere}
+    .quick-action.copy{width:100%;text-align:left;cursor:pointer}
+    .quick-action svg{width:20px;height:20px}
+    footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0 36px;color:var(--muted);font-size:11px}
+    footer strong{color:var(--ink)}
+    .back-top{position:fixed;right:25px;bottom:24px;width:43px;height:43px;background:var(--accent);color:#fff;display:grid;place-items:center;border:0;border-radius:13px;box-shadow:0 10px 27px rgba(75,89,245,.26);z-index:40;opacity:0;pointer-events:none;transform:translateY(13px);transition:opacity .2s,transform .2s}
+    .back-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+    .toast{position:fixed;bottom:30px;left:50%;transform:translate(-50%,25px);padding:12px 20px;background:var(--ink);color:var(--bg);border-radius:12px;font-size:12px;font-weight:750;opacity:0;pointer-events:none;z-index:100;transition:opacity .25s,transform .25s;box-shadow:0 12px 35px rgba(0,0,0,.15)}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    .english-card{border-radius:22px;border:1px solid var(--line);padding:34px 40px;background:var(--surface);box-shadow:var(--shadow)}
+    .english-card p{font-size:14px;line-height:1.85;max-width:890px;margin:0 0 17px;color:var(--text)}
+    .english-card strong{color:var(--ink)}
+    .english-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:23px}
+    @media (max-width:600px){.english-card{padding:24px 21px}.english-card p{font-size:13px}}
+    @media (max-width:1100px){.nav-links{gap:17px}.hero-main{padding:58px 44px 43px}.hero-bottom{padding-inline:44px}.hero h1{font-size:clamp(40px,5.1vw,60px)}.floating-note{left:-20px}.journey{grid-template-columns:185px 1fr;gap:30px}}
+    @media (max-width:860px){.container{width:min(100% - 44px,740px)}.header-inner{min-height:69px}.nav-links{position:absolute;top:calc(100% + 1px);left:0;right:0;display:none;background:var(--surface);padding:10px 22px 20px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.nav-links.is-open{display:flex}.nav-links a{padding:12px 3px;font-size:13px}.menu-toggle{display:grid}.nav-print{display:flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;border:0;border-radius:12px;min-height:44px;font-weight:800;font-size:12px;margin-top:9px}.header-cta{display:none}.hero{padding-top:24px}.hero-shell{min-height:0}.hero-main{grid-template-columns:1fr .72fr;padding:46px 38px 37px;min-height:0;gap:14px}.hero h1{font-size:clamp(36px,5.3vw,54px)}.hero-summary{font-size:13px}.hero-aside{min-height:340px}.portrait-wrap{max-width:260px}.floating-note{bottom:4px;left:-29px;padding:10px 12px;max-width:154px}.floating-note span{font-size:10px}.hero-bottom{padding:19px 38px}.metrics{grid-template-columns:repeat(2,1fr)}.expertise-grid{grid-template-columns:repeat(2,1fr)}.journey{grid-template-columns:1fr;gap:25px}.journey-aside{position:static}.journey-aside p{max-width:560px}.cert-grid{grid-template-columns:repeat(2,1fr)}.contact-card{padding:43px;grid-template-columns:1fr;gap:25px}}
+    @media(max-width:600px){html{scroll-padding-top:82px}.container{width:calc(100% - 30px)}.brand{min-width:0}.brand-name{font-size:12px}.header-actions{gap:6px}.hero{padding-top:15px}.hero-shell{border-radius:22px}.hero-main{grid-template-columns:1fr;padding:37px 23px 25px;gap:31px}.hero h1{font-size:clamp(38px,9.2vw,53px);max-width:470px}.eyebrow{font-size:10px;letter-spacing:.16em;margin-bottom:20px}.hero-summary{font-size:13px;line-height:1.75;margin:22px 0 23px}.hero-cta .btn{padding-inline:14px;font-size:11px}.hero-aside{min-height:300px;justify-content:center;padding:0 14px}.portrait-wrap{width:235px;max-width:74%;aspect-ratio:.86}.floating-note{bottom:10px;left:calc(50% - 148px)}.hero-bottom{padding:20px 23px;display:block}.hero-bottom .focus-list{gap:8px 14px}.hero-bottom .focus-list span+span::before{margin-right:13px}.hero-bottom .location{margin-top:11px;display:block;color:#97a5ba}.section{padding-top:78px}.section-head{display:block;margin-bottom:25px}.section-description{margin-top:14px}.metrics{gap:10px}.metric{padding:21px 17px;min-height:169px;border-radius:16px}.metric-num{font-size:38px}.metric-label{font-size:12px}.metric-meta{font-size:10px}.timeline{padding-left:18px;gap:13px}.job{padding:24px 20px;border-radius:18px}.job::before{left:-26px;width:12px;height:12px}.job h3{font-size:20px}.job-kicker{font-size:10px}.job li{font-size:12px}.expertise-grid{gap:10px}.expertise{padding:18px 16px 20px;min-height:205px;border-radius:16px}.expertise-icon{margin-bottom:20px}.expertise h3{font-size:14px}.expertise p{font-size:11px}.education-grid{grid-template-columns:1fr;gap:10px}.education-card{min-height:145px;padding:22px}.cert-heading{margin-top:41px}.cert-grid{grid-template-columns:1fr}.cert{min-height:0;padding:14px 16px}.filter-tabs{gap:6px}.filter-btn{font-size:10px;padding:9px 13px}.contact-section{padding-bottom:24px}.contact-card{padding:33px 22px;border-radius:22px}.contact-card h2{font-size:36px}.quick-action{padding:15px}.quick-action strong{font-size:12px}footer{align-items:start;flex-direction:column;gap:5px;padding-bottom:26px}.back-top{right:16px;bottom:18px}}
+    @media(max-width:600px){.ai-capability{padding:20px 18px;border-radius:16px}.ai-capability h3{font-size:16px}.ai-capability p{font-size:11px}.ai-symbol{flex-basis:39px;height:39px}.ai-steps span{font-size:9px}}
+    @media(max-width:355px){.brand-name{font-size:11px}.brand-mark{width:34px;height:34px}.hero-cta{flex-direction:column;align-items:stretch}.hero-cta .btn{width:100%}.hero h1{font-size:36px}.metric-num{font-size:34px}.expertise-grid{grid-template-columns:1fr}.expertise{min-height:0}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+    @page{size:A4;margin:13mm}
+    @media print{
+      :root,:root[data-theme="dark"]{color-scheme:light;--bg:#fff;--surface:#fff;--surface-2:#f2f4f6;--ink:#172334;--text:#344155;--muted:#687588;--line:#dce2e7;--accent:#3546db;--accent-faint:#eff0ff}
+      html,body{background:#fff!important;color:#172334!important;font-size:11px!important;overflow:visible!important}
+      .site-header,.progress,.back-top,.toast,.hero-cta,.filter-tabs,footer,.job summary,.contact-actions .copy svg{display:none!important}
+      .container{width:100%!important;max-width:none!important}.hero{padding:0}.hero-shell,.contact-card{background:#101b2c!important;color:#fff!important;print-color-adjust:exact;-webkit-print-color-adjust:exact;box-shadow:none;border-radius:16px}.hero-main{min-height:0;padding:29px;grid-template-columns:1fr 190px}.hero-aside{min-height:220px}.portrait-wrap{width:180px;aspect-ratio:.88}.floating-note{display:none}.hero h1{font-size:40px}.hero-summary{font-size:11px;line-height:1.55}.hero-bottom{padding:12px 29px}.section{padding-top:29px}.section-head{margin-bottom:15px}.section h2{font-size:29px}.metrics{grid-template-columns:repeat(4,1fr)}.metric{padding:12px;min-height:120px;box-shadow:none}.metric-num{font-size:32px}.metric-label{font-size:10px}.metric-meta{font-size:9px}.caption-line{font-size:9px}.journey{display:block}.journey-aside{margin-bottom:16px}.timeline{padding-left:20px;gap:12px}.job{box-shadow:none;padding:17px 19px;break-inside:avoid}.job::before{left:-28px}.job h3{font-size:18px}.job li,.job p{font-size:10px}.job details{margin-top:10px;padding-top:9px}.job details[open] ul{display:grid!important}.tags{margin-top:10px}.expertise-grid{grid-template-columns:repeat(4,1fr)}.expertise{min-height:0;padding:15px}.expertise h3{font-size:12px}.expertise p{font-size:10px}.expertise-icon{margin-bottom:12px}.education-card{min-height:0;padding:17px}.education-card h3{font-size:16px}.cert-heading{margin-top:20px}.cert-grid{grid-template-columns:repeat(3,1fr)}.cert{min-height:0;padding:10px}.contact-section{padding-bottom:0}.contact-card{padding:28px;grid-template-columns:1fr 1fr}.contact-card h2{font-size:30px}.quick-action{padding:10px}.section-description{font-size:10px}.metric,.expertise,.education-card,.cert{break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+<a class="skip" href="#contenido">Ir al contenido</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#inicio" aria-label="Harold Correa, volver al inicio"><span class="brand-mark">HC.</span><span class="brand-name">HAROLD CORREA<small>Product · Strategy · CX</small></span></a>
+    <nav class="nav-links" id="navigation" aria-label="Navegación principal">
+      <a href="#international">English</a><a href="#resultados">Resultados</a><a href="#experiencia">Experiencia</a><a href="#especialidades">Especialidades</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a><button type="button" class="nav-print" id="mobilePrint">Guardar o imprimir en PDF</button>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Activar modo oscuro" title="Cambiar tema">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="themeIcon" d="M20.985 12.486A9 9 0 0 1 11.514 3.015 9 9 0 1 0 20.985 12.486Z"/></svg>
+      </button>
+      <button type="button" class="btn btn-primary header-cta" id="headerPrint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg> Guardar en PDF</button>
+      <button type="button" class="icon-btn menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="container"><div class="hero-shell">
+      <div class="hero-main">
+        <div>
+          <p class="eyebrow">Hola, soy Harold Correa</p>
+          <h1 id="hero-title">Producto que conecta <span class="highlight">negocio y cliente.</span></h1>
+          <p class="hero-summary">Profesional de gestión de producto con más de cuatro años de experiencia en telecomunicaciones y logística. Integro desarrollo de productos digitales, CRM, estrategia comercial y experiencia del cliente; coordino equipos funcionalmente para transformar necesidades en soluciones concretas. Integro la IA generativa estratégicamente para analizar oportunidades, explorar soluciones y fortalecer decisiones de producto y negocio.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#experiencia">Explorar mi experiencia <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+            <a class="btn btn-outline" href="mailto:hcorrea627@gmail.com">Contáctame <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></a>
+          </div>
+        </div>
+        <div class="hero-aside" aria-label="Fotografía profesional de Harold Correa">
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="portrait-wrap"><img class="portrait" src="data:image/jpeg;base64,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" alt="Fotografía profesional de Harold Correa" width="280" height="379"></div>
+          <div class="floating-note"><span class="dot" aria-hidden="true"></span><span>Enfoque en producto, CX y ejecución.</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><div class="focus-list"><span>Product Owner</span><span>CRM &amp; Growth</span><span>Customer Experience</span></div><span class="location">Quito, Ecuador</span></div>
+    </div></div>
+  </section>
+
+  <section id="international" class="section" aria-labelledby="international-title" lang="en"><div class="container">
+    <div class="section-head"><div><span class="section-overline">International profile</span><h2 id="international-title">Product, CRM &amp; Customer Experience.</h2></div><p class="section-description">A concise overview for international recruiters.</p></div>
+    <div class="english-card">
+      <p>I'm a product management professional based in Quito, Ecuador, with over four years of experience across telecommunications and logistics. My background combines digital product development, pricing, customer experience, CRM initiatives, market analysis, and cross-functional project coordination.</p>
+      <p>At Geomil Group, I led the functional coordination of App GEO, defining requirements and managing the backlog with seven professionals from different departments. The application was ready for launch. I also trained 160 colleagues on commercial product information. At PuntoNet, I worked with cross-functional teams across technical and commercial departments on product development, launches, testing, and improvements, and trained 400 sales professionals. My experience includes coordinating across departments, not direct line management.</p>
+      <p>I am interested in international opportunities in Product Management, CRM, Customer Experience, Customer Success, and Project or Business Operations. <strong>English level: B1 (Intermediate).</strong></p>
+      <div class="english-actions"><a class="btn btn-primary" href="https://www.linkedin.com/in/haroldcorrea/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a><a class="btn btn-light" href="mailto:hcorrea627@gmail.com">Contact me</a></div>
+    </div>
+  </div></section>
+  <section id="resultados" class="section" aria-labelledby="results-title"><div class="container">
+    <div class="section-head"><div><span class="section-overline">01 / Impacto</span><h2 id="results-title">Experiencia en cifras.</h2></div><p class="section-description">Trayectoria, coordinación y contribuciones verificables en diferentes proyectos.</p></div>
+    <div class="metrics">
+      <article class="metric"><div class="metric-num">4<span class="unit">+ años</span></div><div class="metric-label">Trayectoria profesional</div><div class="metric-meta">Producto, CX, proyectos y operaciones</div></article>
+      <article class="metric"><div class="metric-num">7</div><div class="metric-label">Profesionales coordinados</div><div class="metric-meta">Equipo funcional recurrente de App GEO · Geomil</div></article>
+      <article class="metric"><div class="metric-num">560</div><div class="metric-label">Colaboradores capacitados</div><div class="metric-meta">400 en PuntoNet · 160 en Geomil</div></article>
+      <article class="metric"><div class="metric-num">2</div><div class="metric-label">Sectores de experiencia</div><div class="metric-meta">Telecomunicaciones y logística</div></article>
+    </div><p class="caption-line">Capacitaciones: 400 en PuntoNet y 160 en Geomil. Los 7 profesionales corresponden exclusivamente a la coordinación funcional recurrente de App GEO; en PuntoNet colaboré con equipos completos de distintas áreas. No se presentan métricas posteriores al lanzamiento de App GEO.</p>
+  </div></section>
+  <section id="experiencia" class="section" aria-labelledby="experience-title"><div class="container journey">
+    <div class="journey-aside"><span class="section-overline">02 / Trayectoria</span><h2 id="experience-title">Mi experiencia.</h2><p>Del contacto directo con el cliente a la gestión transversal de producto, proyectos y crecimiento comercial.</p></div>
+    <div class="timeline">
+      <article class="job"><div class="job-kicker"><span class="company">GEOMIL GROUP · QUITO</span><span>NOV 2025 — NOV 2026</span></div><h3>Analista de Producto y Proyectos</h3>
+        <ul><li>Gestioné iniciativas de evolución de servicios, adopción, recurrencia y experiencia del cliente.</li><li>Identifiqué oportunidades mediante comportamiento de clientes, desempeño comercial, investigación de mercado y benchmarking.</li><li>Diseñé propuestas comerciales, promociones y beneficios de fidelización con criterios de segmentación y pricing.</li></ul>
+        <details><summary>Ver más responsabilidades</summary><ul><li>Desarrollé iniciativas de CRM: segmentación, comunicaciones y análisis de engagement, conversión y recurrencia.</li><li>Levanté y prioricé requerimientos funcionales y backlog de Producto, coordinando implementaciones con Sistemas y stakeholders.</li><li>Coordiné iniciativas end-to-end entre Sistemas, Marketing, Comercial, Operaciones y CX, gestionando dependencias y entregables.</li><li>Lideré funcionalmente App GEO, coordinando a siete profesionales recurrentes de Sistemas y Operaciones, Marketing y Facturación, sin jefatura jerárquica directa. La aplicación completó su desarrollo funcional y quedó lista para su lanzamiento.</li><li>Capacité a 160 colaboradores en conocimientos y lineamientos comerciales de producto.</li><li>Incorporé IA generativa de manera estratégica en el análisis de mercado, benchmarking, exploración de alternativas, definición de propuestas y documentación de producto, aportando contexto y criterio de negocio.</li></ul></details>
+        <div class="tags"><span class="tag">Product Management</span><span class="tag">CRM</span><span class="tag">Benchmarking</span><span class="tag">CX</span><span class="tag">IA estratégica</span></div>
+      </article>
+      <article class="job"><div class="job-kicker"><span class="company">PUNTONET S.A. · QUITO</span><span>JUN 2022 — JUL 2025</span></div><h3>Analista de Desarrollo de Productos Masivos</h3>
+        <ul><li>Lideré la configuración, validación y lanzamiento de productos, planes, tarifas y promociones bajo Scrum.</li><li>Coordiné requerimientos funcionales, pruebas y liberaciones con equipos multidisciplinarios de áreas técnicas y comerciales, colaborando con equipos completos sin ejercer jefatura jerárquica.</li><li>Participé en alianzas e iniciativas de propuesta de valor como Zapping y Celerity Play.</li><li>Capacité a 400 ejecutivos comerciales sobre beneficios, condiciones y argumentarios de nuevos productos.</li></ul>
+        <details><summary>Ver más responsabilidades</summary><ul><li>Coordiné la creación y validación de MVPs, impulsando pruebas, ajustes y liberaciones en ciclos cortos.</li><li>Gestioné reportes regulatorios ante ARCOTEL sobre tarifas, promociones y planes comerciales, con foco en trazabilidad y cumplimiento.</li><li>Mantuve actualizada la BCA con productos, tarifas, promociones y condiciones comerciales.</li><li>Documenté requerimientos funcionales y ejecuté pruebas de configuración antes de salidas a producción.</li></ul></details>
+        <div class="tags"><span class="tag">Scrum</span><span class="tag">MVPs</span><span class="tag">Lanzamientos</span><span class="tag">Coordinación transversal</span></div>
+      </article>
+      <article class="job"><div class="job-kicker"><span class="company">PUNTONET S.A. · QUITO</span><span>ETAPA ANTERIOR</span></div><h3>Ejecutivo de Atención al Cliente Volante</h3>
+        <ul><li>Atendí y resolví requerimientos de clientes, con foco en calidad de servicio y experiencia.</li><li>Participé en acciones de fidelización y retención mediante seguimiento personalizado.</li><li>Di seguimiento a casos críticos y articulé soluciones con áreas operativas.</li></ul>
+        <div class="tags"><span class="tag">Customer Experience</span><span class="tag">Retención</span><span class="tag">Mejora continua</span></div>
+      </article>
+    </div>
+  </div></section>
+  <section id="especialidades" class="section" aria-labelledby="specialties-title"><div class="container">
+    <div class="section-head"><div><span class="section-overline">03 / Capacidades</span><h2 id="specialties-title">Lo que aporto.</h2></div><p class="section-description">Una visión integrada entre estrategia, ejecución y experiencia del cliente.</p></div>
+    <div class="expertise-grid">
+      <article class="expertise"><span class="expertise-icon" aria-hidden="true">↗</span><h3>Gestión de producto</h3><p>Ciclo de vida, propuesta de valor, pricing, backlog, MVPs y lanzamientos.</p></article>
+      <article class="expertise"><span class="expertise-icon" aria-hidden="true">◎</span><h3>CRM &amp; Growth</h3><p>Segmentación, fidelización, campañas, adopción y recurrencia.</p></article>
+      <article class="expertise"><span class="expertise-icon" aria-hidden="true">✳</span><h3>CX &amp; UX Research</h3><p>Comportamiento del cliente, análisis de necesidades y mejora de la experiencia.</p></article>
+      <article class="expertise"><span class="expertise-icon" aria-hidden="true">≋</span><h3>Datos &amp; ejecución</h3><p>Investigación de mercado, benchmarking, Scrum y coordinación transversal.</p></article>
+    </div>
+    <aside class="ai-capability" aria-labelledby="ai-title">
+      <div class="ai-capability-head"><span class="ai-symbol" aria-hidden="true">✦</span><div><span class="ai-kicker">Competencia transversal</span><h3 id="ai-title">Uso estratégico de IA en producto y negocio</h3></div></div>
+      <p>Integro la IA generativa como una herramienta estratégica en mi trabajo de Producto, CRM, CX y marketing: investigo mercados y competidores, analizo información, exploro oportunidades y escenarios, desarrollo propuestas de valor y pricing, estructuro journeys y comunicaciones, y preparo documentación funcional y presentaciones. <strong>Mi aporte está en definir el problema, aportar contexto de negocio, evaluar alternativas y convertir los hallazgos en decisiones y acciones concretas.</strong></p>
+      <div class="ai-steps" aria-label="Mi método de trabajo con IA"><span>01 · Definir reto y contexto</span><span>02 · Explorar y analizar opciones</span><span>03 · Decidir y aplicar</span></div>
+    </aside>
+  </div></section>
+  <section id="formacion" class="section" aria-labelledby="education-title"><div class="container">
+    <div class="section-head"><div><span class="section-overline">04 / Desarrollo</span><h2 id="education-title">Formación y aprendizaje.</h2></div><p class="section-description">Base académica en Economía y formación continua en Marketing, Producto y CX.</p></div>
+    <div class="education-grid">
+      <article class="education-card"><div class="edu-years">2025 — ACTUALIDAD</div><h3>Marketing</h3><p>Universidad Internacional del Ecuador (UIDE) · Quito</p><span class="edu-status">EN CURSO</span></article>
+      <article class="education-card"><div class="edu-years">2020 — 2024</div><h3>Economía</h3><p>Universidad Técnica Particular de Loja (UTPL) · Quito</p><span class="edu-status">FORMACIÓN ACADÉMICA</span></article>
+    </div>
+    <div class="cert-heading"><h3>Certificaciones <span style="color:var(--muted);font-size:13px;font-weight:600">(11)</span></h3></div>
+    <div class="filter-tabs" role="group" aria-label="Filtrar certificaciones">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todas</button>
+      <button type="button" class="filter-btn" data-filter="producto" aria-pressed="false">Producto &amp; Scrum</button>
+      <button type="button" class="filter-btn" data-filter="marketing" aria-pressed="false">Marketing</button>
+      <button type="button" class="filter-btn" data-filter="cx" aria-pressed="false">Experiencia del cliente</button>
+    </div>
+    <div class="cert-grid" id="certGrid">
+      <div class="cert" data-category="producto"><span class="cert-symbol">PO</span><div><p class="cert-name">Scrum Product Owner</p><div class="cert-source">CertiProf</div></div></div>
+      <div class="cert" data-category="producto"><span class="cert-symbol">PM</span><div><p class="cert-name">Product Discovery Micro-Certification</p><div class="cert-source">Product School</div></div></div>
+      <div class="cert" data-category="producto"><span class="cert-symbol">PM</span><div><p class="cert-name">Product Launches Micro-Certification</p><div class="cert-source">Product School</div></div></div>
+      <div class="cert" data-category="producto"><span class="cert-symbol">PM</span><div><p class="cert-name">Product-Led Growth Micro-Certification</p><div class="cert-source">Product School</div></div></div>
+      <div class="cert" data-category="producto"><span class="cert-symbol">PM</span><div><p class="cert-name">Product Strategy Micro-Certification</p><div class="cert-source">Product School</div></div></div>
+      <div class="cert" data-category="producto"><span class="cert-symbol">PM</span><div><p class="cert-name">Product Roadmapping Micro-Certification</p><div class="cert-source">Product School</div></div></div>
+      <div class="cert" data-category="marketing"><span class="cert-symbol">MK</span><div><p class="cert-name">SEO: Optimización para motores de búsqueda</p><div class="cert-source">HubSpot Academy</div></div></div>
+      <div class="cert" data-category="marketing"><span class="cert-symbol">MK</span><div><p class="cert-name">Marketing en Redes Sociales</p><div class="cert-source">HubSpot Academy</div></div></div>
+      <div class="cert" data-category="marketing"><span class="cert-symbol">MK</span><div><p class="cert-name">Marketing Digital</p><div class="cert-source">HubSpot Academy</div></div></div>
+      <div class="cert" data-category="cx"><span class="cert-symbol">CX</span><div><p class="cert-name">Experiencia del cliente: Analítica y Gestión de datos</p><div class="cert-source">Crehana</div></div></div>
+      <div class="cert" data-category="cx"><span class="cert-symbol">CX</span><div><p class="cert-name">Customer Experience: Diseña la experiencia de tu cliente</p><div class="cert-source">Crehana</div></div></div>
+    </div>
+  </div></section>
+  <section id="contacto" class="section contact-section" aria-labelledby="contact-title"><div class="container">
+    <div class="contact-card">
+      <div><span class="section-overline">05 / Contacto</span><h2 id="contact-title">Conversemos sobre el siguiente desafío.</h2><p>Me interesan los retos en los que producto, datos y experiencia del cliente se traduzcan en decisiones y resultados para el negocio. Referencias profesionales disponibles a solicitud.</p></div>
+      <div class="contact-actions">
+        <a class="quick-action" href="mailto:hcorrea627@gmail.com"><span><small>Correo electrónico</small><strong>hcorrea627@gmail.com</strong></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+        <a class="quick-action" href="https://www.linkedin.com/in/haroldcorrea/" target="_blank" rel="noopener noreferrer"><span><small>LinkedIn</small><strong>linkedin.com/in/haroldcorrea/</strong></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+        <a class="quick-action" href="tel:+593999040569"><span><small>Teléfono · Ecuador</small><strong>+593 99 904 0569</strong></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 3 3 3-2 3a16 16 0 0 0 8 8l3-2 3 3v3c-11 0-18-7-18-18z"/></svg></a>
+        <button type="button" class="quick-action copy" id="copyMail"><span><small>Acción rápida</small><strong>Copiar correo al portapapeles</strong></span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer class="container"><span><strong>Harold Jerson Correa Pulido</strong> · Quito, Ecuador</span><span>© <span id="year">2026</span> · Perfil profesional · Sitio en un solo archivo HTML</span></footer>
+<button type="button" class="back-top" id="backTop" aria-label="Volver arriba"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const themeIcon = document.getElementById('themeIcon');
+  const menuBtn = document.getElementById('menuBtn');
+  const navigation = document.getElementById('navigation');
+  const progress = document.getElementById('progress');
+  const backTop = document.getElementById('backTop');
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  const moon = 'M20.985 12.486A9 9 0 0 1 11.514 3.015 9 9 0 1 0 20.985 12.486Z';
+  const sun = 'M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z';
+  let savedTheme = null;
+  try { savedTheme = localStorage.getItem('hc-theme'); } catch (_) {}
+  const initialTheme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : 'light';
+  function setTheme(value) {
+    root.dataset.theme = value;
+    themeBtn.setAttribute('aria-label', value === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro');
+    themeIcon.setAttribute('d', value === 'dark' ? sun : moon);
+    document.querySelector('meta[name="theme-color"]').setAttribute('content',value === 'dark' ? '#0b121d' : '#f7f8f6');
+    try { localStorage.setItem('hc-theme', value); } catch (_) {}
+  }
+  setTheme(initialTheme);
+  themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  function closeMenu() { navigation.classList.remove('is-open'); menuBtn.setAttribute('aria-expanded','false'); menuBtn.setAttribute('aria-label','Abrir menú'); }
+  menuBtn.addEventListener('click', () => {
+    const open = navigation.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+  });
+  navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+  document.addEventListener('click', event => { if (!navigation.contains(event.target) && !menuBtn.contains(event.target)) closeMenu(); });
+  const filterBtns = [...document.querySelectorAll('.filter-btn')];
+  const certificates = [...document.querySelectorAll('.cert')];
+  filterBtns.forEach(button => button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
+    filterBtns.forEach(b => b.setAttribute('aria-pressed',String(b === button)));
+    certificates.forEach(card => {card.hidden = filter !== 'all' && card.dataset.category !== filter;});
+  }));
+  function notify(message){toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2600);}
+  document.getElementById('copyMail').addEventListener('click', async () => {
+    const email='hcorrea627@gmail.com';
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error('clipboard unavailable');
+      await navigator.clipboard.writeText(email);
+      notify('Correo copiado al portapapeles');
+    } catch (_) {
+      const field = document.createElement('textarea'); field.value=email;field.style.position='fixed';field.style.opacity='0';
+      document.body.appendChild(field);field.select();
+      let success=false;
+      try {success=document.execCommand('copy');} catch (_) {}
+      field.remove();
+      notify(success?'Correo copiado al portapapeles':'Copia este correo: '+email);
+    }
+  });
+  function updateScroll() {
+    const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    progress.style.width = Math.min(100, Math.max(0, window.scrollY / max * 100)) + '%';
+    backTop.classList.toggle('visible',window.scrollY > 700);
+  }
+  let ticking=false;
+  window.addEventListener('scroll', () => {if(!ticking){requestAnimationFrame(()=>{updateScroll();ticking=false;});ticking=true;}},{passive:true});
+  window.addEventListener('resize',updateScroll,{passive:true});
+  updateScroll();
+  backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+  const sectionIds=['international','resultados','experiencia','especialidades','formacion','contacto'];
+  if ('IntersectionObserver' in window){
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){navigation.querySelectorAll('a').forEach(a=>a.removeAttribute('aria-current'));
+          const current=navigation.querySelector('a[href="#'+entry.target.id+'"]');if(current)current.setAttribute('aria-current','true');}
+      });
+    },{rootMargin:'-18% 0px -65% 0px',threshold:0});
+    sectionIds.forEach(id=>{const section=document.getElementById(id);if(section)observer.observe(section);});
+  }
+  const roleDetails=[...document.querySelectorAll('.job details')];
+  let openBeforePrint=[];
+  let hiddenBeforePrint=[];
+  window.addEventListener('beforeprint',()=>{
+    openBeforePrint=roleDetails.map(d=>d.open);roleDetails.forEach(d=>d.open=true);
+    hiddenBeforePrint=certificates.map(c=>c.hidden);certificates.forEach(c=>c.hidden=false);
+  });
+  window.addEventListener('afterprint',()=>{
+    roleDetails.forEach((d,i)=>d.open=openBeforePrint[i]??false);
+    certificates.forEach((c,i)=>c.hidden=hiddenBeforePrint[i]??false);
+  });
+  document.getElementById('headerPrint').addEventListener('click',()=>window.print());
+  document.getElementById('mobilePrint').addEventListener('click',()=>{closeMenu();window.print();});
+  document.getElementById('year').textContent=String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
